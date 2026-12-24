@@ -1,7 +1,7 @@
 {
-  "name": "ดู sportsonline.vc update @23/12/2026",
-  "author": "Update@23/12/2026",
-  "info": "sportsonline.vc Update@23/12/2026",
+  "name": "ดู sportsonline.vc update @24/12/2026",
+  "author": "Update@24/12/2026",
+  "info": "sportsonline.vc Update@24/12/2026",
   "image": "https://img2.pic.in.th/Gemini_Generated_Image_6jd8dr6jd8dr6jd8-1.md.png",
   "groups": [
     {
@@ -18,7 +18,7 @@
         },
         {
           "name": "19:00 Sivasspor x Samsunspor",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/2343.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd11.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd11",
@@ -34,7 +34,7 @@
         },
         {
           "name": "21:00 Fatih KaragÃ¼mrÃ¼k x Rizespor",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/12946.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd11.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd11",
@@ -42,7 +42,7 @@
         },
         {
           "name": "23:00 Alanyaspor x 1461 Trabzon FK",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/5468.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd11.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd11",
@@ -74,7 +74,7 @@
         },
         {
           "name": "23:00 RSB Berkane x Widad TÃ©mara",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/11217.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd9.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd9",
@@ -96,7 +96,7 @@
       "stations": [
         {
           "name": "00:30 Galatasaray x 1984 MuÅspor",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/1192.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd10.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd10",
@@ -112,7 +112,7 @@
         },
         {
           "name": "01:00 Olympiakos Piraeus x AEK Athens",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/1863.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd8.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd8",
@@ -120,7 +120,7 @@
         },
         {
           "name": "01:00 Portimonense x Lourosa",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/11196.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
           "referer": "https://sportsonline.vc/",
           "info": "sporttv2",
@@ -136,7 +136,7 @@
         },
         {
           "name": "03:00 FAR Rabat x Amal Tiznit",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/1029.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd9.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd9",
@@ -144,7 +144,7 @@
         },
         {
           "name": "03:15 Tondela x Benfica B",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "image": "https://cdn.resfu.com/img_data/equipos/6994.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
           "referer": "https://sportsonline.vc/",
           "info": "sporttv1",
