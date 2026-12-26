@@ -1,101 +1,167 @@
 {
-  "name": "ดู sportsonline.vc update @25/12/2026",
-  "author": "Update@25/12/2026",
-  "info": "sportsonline.vc Update@25/12/2026",
+  "name": "ดู sportsonline.vc update @26/12/2026",
+  "author": "Update@26/12/2026",
+  "info": "sportsonline.vc Update@26/12/2026",
   "image": "https://img2.pic.in.th/Gemini_Generated_Image_6jd8dr6jd8dr6jd8-1.md.png",
   "groups": [
     {
-      "name": "วันที่ 23/12/69",
+      "name": "วันที่ 26/12/69",
       "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
       "stations": [
         {
-          "name": "17:00 BandÄ±rmaspor x GenÃ§lerbirliÄi",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+          "name": "15:40 Western Sydney Wanderers x Newcastle Jets",
+          "image": "https://cdn.resfu.com/img_data/equipos/1796.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd2.php",
           "referer": "https://sportsonline.vc/",
-          "info": "hd11",
+          "info": "hd2",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "19:00 Sivasspor x Samsunspor",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+          "name": "19:30 Aston Villa x Leeds United",
+          "image": "https://cdn.resfu.com/img_data/equipos/297.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd2.php",
           "referer": "https://sportsonline.vc/",
-          "info": "hd11",
+          "info": "hd2",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "19:30 Darts: World Darts Championship",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+          "name": "19:30 Aston Villa x Leeds United",
+          "image": "https://cdn.resfu.com/img_data/equipos/297.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
           "referer": "https://sportsonline.vc/",
-          "info": "hd1",
+          "info": "eleven1",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "21:00 Fatih KaragÃ¼mrÃ¼k x Rizespor",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+          "name": "19:30 Aston Villa x Leeds United",
+          "image": "https://cdn.resfu.com/img_data/equipos/297.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br2.php",
           "referer": "https://sportsonline.vc/",
-          "info": "hd11",
+          "info": "br2",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "23:00 Alanyaspor x 1461 Trabzon FK",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+          "name": "19:30 Sheffield United x Middlesbrough",
+          "image": "https://cdn.resfu.com/img_data/equipos/9182.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd8.php",
           "referer": "https://sportsonline.vc/",
-          "info": "hd11",
+          "info": "hd8",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "23:00 Al Nassr x Al-Ahli",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd5.php",
-          "referer": "https://sportsonline.vc/",
-          "info": "hd5",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
-        },
-        {
-          "name": "23:00 Al Nassr x Al-Ahli",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd6.php",
-          "referer": "https://sportsonline.vc/",
-          "info": "hd6",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
-        },
-        {
-          "name": "23:00 Al Nassr x Al-Ahli",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "name": "19:30 Sheffield United x Middlesbrough",
+          "image": "https://cdn.resfu.com/img_data/equipos/9182.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
           "referer": "https://sportsonline.vc/",
           "info": "sporttv1",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "23:00 RSB Berkane x Widad TÃ©mara",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "name": "19:30 Sheffield United x Middlesbrough",
+          "image": "https://cdn.resfu.com/img_data/equipos/9182.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br6.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "br6",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "19:30 Bolton Wanderers x Burnley",
+          "image": "https://cdn.resfu.com/img_data/equipos/526.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd9.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd9",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "23:30 Alpine Skiing: Alpine Skiing World Cup",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "name": "22:00 Tottenham Hotspur x AFC Bournemouth",
+          "image": "https://cdn.resfu.com/img_data/equipos/2523.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd11",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Tottenham Hotspur x AFC Bournemouth",
+          "image": "https://cdn.resfu.com/img_data/equipos/2523.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "eleven1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Everton x Sunderland",
+          "image": "https://cdn.resfu.com/img_data/equipos/1017.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd2.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd2",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
-        }
-      ]
-    },
-    {
-      "name": "วันที่ 24/12/69",
-      "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-      "stations": [
+        },
         {
-          "name": "00:30 Galatasaray x 1984 MuÅspor",
+          "name": "22:00 Everton x Sunderland",
+          "image": "https://cdn.resfu.com/img_data/equipos/1017.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "eleven3",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Fulham x Brighton & Hove Albion",
+          "image": "https://cdn.resfu.com/img_data/equipos/1183.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Fulham x Brighton & Hove Albion",
+          "image": "https://cdn.resfu.com/img_data/equipos/1183.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "eleven2",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Fulham x Brighton & Hove Albion",
+          "image": "https://cdn.resfu.com/img_data/equipos/1183.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br2.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "br2",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Ipswich Town x Brentford",
+          "image": "https://cdn.resfu.com/img_data/equipos/1387.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd5.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd5",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Ipswich Town x Brentford",
+          "image": "https://cdn.resfu.com/img_data/equipos/1387.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br6.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "br6",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Blackburn Rovers x Birmingham City",
+          "image": "https://cdn.resfu.com/img_data/equipos/507.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "sporttv1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Blackburn Rovers x Birmingham City",
+          "image": "https://cdn.resfu.com/img_data/equipos/507.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br5.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "br5",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "22:00 Celtic x Motherwell",
           "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd10.php",
           "referer": "https://sportsonline.vc/",
@@ -103,23 +169,109 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "01:00 Maghreb FÃ¨s x Moghreb TÃ©touan",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd9.php",
-          "referer": "https://sportsonline.vc/",
-          "info": "hd9",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
-        },
-        {
-          "name": "01:00 Olympiakos Piraeus x AEK Athens",
-          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "name": "22:00 Peterborough United x Wycombe Wanderers",
+          "image": "https://cdn.resfu.com/img_data/equipos/5653.png?size=120x&lossy=1",
           "url": "https://sportsonliinne.click/channels/hd/hd8.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd8",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "01:00 Portimonense x Lourosa",
+          "name": "22:00 West Ham United x Norwich City",
+          "image": "https://cdn.resfu.com/img_data/equipos/2804.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd9",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        }
+      ]
+    },
+    {
+      "name": "วันที่ 27/12/69",
+      "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+      "stations": [
+        {
+          "name": "00:30 Hull City x Liverpool",
+          "image": "https://cdn.resfu.com/img_data/equipos/1341.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "00:30 Hull City x Liverpool",
+          "image": "https://cdn.resfu.com/img_data/equipos/1341.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "eleven1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "00:30 Hull City x Liverpool",
+          "image": "https://cdn.resfu.com/img_data/equipos/1341.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br2.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "br2",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "00:45 Kilmarnock x Rangers",
+          "image": "https://cdn.resfu.com/img_data/equipos/2044.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd9",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "00:45 Kilmarnock x Rangers",
+          "image": "https://cdn.resfu.com/img_data/equipos/2044.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "sporttv1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "03:00 Newcastle United x Manchester City",
+          "image": "https://cdn.resfu.com/img_data/equipos/1796.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "hd1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "03:00 Newcastle United x Manchester City",
+          "image": "https://cdn.resfu.com/img_data/equipos/1796.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "eleven1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "03:00 Newcastle United x Manchester City",
+          "image": "https://cdn.resfu.com/img_data/equipos/1796.png?size=120x&lossy=1",
+          "url": "https://sportsonliinne.click/channels/bra/br2.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "br2",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "05:00 NBA: Indiana Pacers @ Utah Jazz",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "url": "https://sportsonliinne.click/channels/bra/br5.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "Basketball-br5",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "06:00 NBA: New Orleans Pelicans @ Brooklyn Nets",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
+          "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "referer": "https://sportsonline.vc/",
+          "info": "Basketball-sporttv1",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
+        },
+        {
+          "name": "06:00 NHL: Florida Panthers @ Tampa Bay Lightning",
           "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
           "referer": "https://sportsonline.vc/",
@@ -127,27 +279,27 @@
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "02:00 Basketball: Eurocup - Venezia x Roma",
+          "name": "08:00 NBA: Phoenix Suns @ Dallas Mavericks",
           "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/pt/sporttv3.php",
+          "url": "https://sportsonliinne.click/channels/hd/hd2.php",
           "referer": "https://sportsonline.vc/",
-          "info": "Basketball-sporttv3",
+          "info": "Basketball-hd2",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "03:00 FAR Rabat x Amal Tiznit",
+          "name": "08:00 NBA: Detroit Pistons @ Chicago Bulls",
           "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+          "url": "https://sportsonliinne.click/channels/bra/br5.php",
           "referer": "https://sportsonline.vc/",
-          "info": "hd9",
+          "info": "Basketball-br5",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         },
         {
-          "name": "03:15 Tondela x Benfica B",
+          "name": "10:30 NBA: Memphis Grizzlies @ LA Clippers",
           "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
-          "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+          "url": "https://sportsonliinne.click/channels/bra/br5.php",
           "referer": "https://sportsonline.vc/",
-          "info": "sporttv1",
+          "info": "Basketball-br5",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0"
         }
       ]
