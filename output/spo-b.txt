@@ -1,7 +1,7 @@
 {
-  "name": "ดู sportsonline.vc update @30/12/2026",
-  "author": "Update@30/12/2026",
-  "info": "sportsonline.vc Update@30/12/2026",
+  "name": "ดู sportsonline.vc update @31/12/2026",
+  "author": "Update@31/12/2026",
+  "info": "sportsonline.vc Update@31/12/2026",
   "image": "https://img2.pic.in.th/Gemini_Generated_Image_6jd8dr6jd8dr6jd8-1.md.png",
   "groups": [
     {
@@ -78,7 +78,7 @@
         },
         {
           "name": "02:30 Coventry City x Brentford",
-          "image": "https://cdn.resfu.com/img_data/equipos/9189.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd11.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd11",
@@ -86,7 +86,7 @@
         },
         {
           "name": "02:30 Crystal Palace x AFC Bournemouth",
-          "image": "https://cdn.resfu.com/img_data/equipos/860.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd10.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd10",
@@ -94,7 +94,7 @@
         },
         {
           "name": "02:30 Fulham x Arsenal",
-          "image": "https://cdn.resfu.com/img_data/equipos/1183.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd9.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd9",
@@ -102,7 +102,7 @@
         },
         {
           "name": "02:30 Fulham x Arsenal",
-          "image": "https://cdn.resfu.com/img_data/equipos/1183.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
           "referer": "https://sportsonline.vc/",
           "info": "eleven2",
@@ -110,7 +110,7 @@
         },
         {
           "name": "02:30 Fulham x Arsenal",
-          "image": "https://cdn.resfu.com/img_data/equipos/1183.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/bra/br2.php",
           "referer": "https://sportsonline.vc/",
           "info": "br2",
@@ -118,7 +118,7 @@
         },
         {
           "name": "02:30 Manchester United x Sunderland",
-          "image": "https://cdn.resfu.com/img_data/equipos/1635.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd1.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd1",
@@ -126,7 +126,7 @@
         },
         {
           "name": "02:30 Manchester United x Sunderland",
-          "image": "https://cdn.resfu.com/img_data/equipos/1635.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
           "referer": "https://sportsonline.vc/",
           "info": "eleven1",
@@ -134,7 +134,7 @@
         },
         {
           "name": "02:30 Manchester United x Sunderland",
-          "image": "https://cdn.resfu.com/img_data/equipos/1635.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/bra/br3.php",
           "referer": "https://sportsonline.vc/",
           "info": "br3",
@@ -142,7 +142,7 @@
         },
         {
           "name": "02:30 Newcastle United x Nottingham Forest",
-          "image": "https://cdn.resfu.com/img_data/equipos/1796.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd3.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd3",
@@ -150,7 +150,7 @@
         },
         {
           "name": "02:30 Futsal: Venda Nova x Benfica",
-          "image": "https://cdn.resfu.com/img_data/equipos/9247.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
           "referer": "https://sportsonline.vc/",
           "info": "sporttv2",
@@ -174,7 +174,7 @@
         },
         {
           "name": "02:45 Rangers x Dundee",
-          "image": "https://cdn.resfu.com/img_data/equipos/12781.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd4.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd4",
@@ -182,7 +182,7 @@
         },
         {
           "name": "03:15 Aston Villa x Liverpool",
-          "image": "https://cdn.resfu.com/img_data/equipos/297.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd2.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd2",
@@ -190,7 +190,7 @@
         },
         {
           "name": "03:15 Aston Villa x Liverpool",
-          "image": "https://cdn.resfu.com/img_data/equipos/297.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
           "referer": "https://sportsonline.vc/",
           "info": "eleven3",
@@ -198,7 +198,7 @@
         },
         {
           "name": "03:15 Aston Villa x Liverpool",
-          "image": "https://cdn.resfu.com/img_data/equipos/297.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/bra/br6.php",
           "referer": "https://sportsonline.vc/",
           "info": "br6",
@@ -206,7 +206,7 @@
         },
         {
           "name": "03:15 Ipswich Town x Chelsea",
-          "image": "https://cdn.resfu.com/img_data/equipos/1387.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/hd/hd8.php",
           "referer": "https://sportsonline.vc/",
           "info": "hd8",
@@ -214,7 +214,7 @@
         },
         {
           "name": "03:15 Estoril x Alverca",
-          "image": "https://cdn.resfu.com/img_data/equipos/1007.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
           "referer": "https://sportsonline.vc/",
           "info": "sporttv1",
@@ -222,7 +222,7 @@
         },
         {
           "name": "03:15 Lusitania FC Lourosa x UniÃ£o de Leiria",
-          "image": "https://cdn.resfu.com/img_data/equipos/12131.png?size=120x&lossy=1",
+          "image": "https://img5.pic.in.th/file/secure-sv1/ChatGPT-Image-8-..-2569-16_53_16.md.png",
           "url": "https://sportsonliinne.click/channels/pt/sporttv3.php",
           "referer": "https://sportsonline.vc/",
           "info": "sporttv3",
